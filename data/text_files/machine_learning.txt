@@ -1,0 +1,7 @@
+  Machine Learning is a branch of artificial intelligence (AI) that enables computers to learn from data and improve their performance without being explicitly programmed for every task.
+ Instead of following fixed rules, machine learning algorithms identify patterns, make predictions, and adapt based on the data they process.
+   It is widely used in applications such as recommendation systems, spam email detection, fraud detection, image and speech recognition,
+     natural language processing, and predictive analytics. Machine learning is broadly divided into three main types: supervised learning, unsupervised learning,
+       and reinforcement learning. Popular libraries such as Scikit-learn, TensorFlow, and PyTorch provide powerful tools for developing and deploying machine learning models.
+         As organizations continue to generate large volumes of data, machine learning has become an essential technology for automating decision-making, improving accuracy,
+ and solving complex real-world problems across various industries.
